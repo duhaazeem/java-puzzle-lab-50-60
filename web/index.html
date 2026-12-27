@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Play algorithmic puzzles 50–60 in an interactive DSA notebook.">
+    <meta name="theme-color" content="#ede8d9">
+    <title>Puzzle Lab / 50–60</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./puzzle-data.js" defer></script>
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <a class="skip" href="#workbench">Skip to current game</a>
+    <header class="masthead">
+        <a class="brand" href="./">Puzzle Lab <span>50–60</span></a>
+        <div class="progress">
+            <progress id="progress" max="11" value="0" aria-label="Puzzles solved"></progress>
+            <span id="progress-text">0 of 11 solved</span>
+        </div>
+    </header>
+    <main class="page">
+        <header class="intro">
+            <p>Algorithms / Practice set</p>
+            <h1>The puzzle workbench<span>.</span></h1>
+            <p>Pick a puzzle, try its moves, and check your reasoning.</p>
+        </header>
+        <div class="layout">
+            <nav class="index" aria-label="Puzzle index">
+                <h2>Puzzle index</h2>
+                <ol id="puzzle-list" start="50"></ol>
+            </nav>
+            <article class="workbench" id="workbench" aria-labelledby="puzzle-title">
+                <div class="puzzle-heading">
+                    <p id="puzzle-topic"></p>
+                    <h2 id="puzzle-title" tabindex="-1"></h2>
+                    <p id="puzzle-rules"></p>
+                </div>
+                <div class="game" id="game"></div>
+                <p class="feedback" id="feedback" role="status"></p>
+                <div class="notes">
+                    <details id="hint"><summary>Need a hint?</summary><p id="hint-text"></p></details>
+                    <details id="solution" hidden><summary>Why it works</summary><p id="solution-text"></p></details>
+                    <a id="next-puzzle" hidden>Next puzzle →</a>
+                </div>
+            </article>
+        </div>
+    </main>
+    <footer class="page">Adapted from <cite>Algorithmic Puzzles</cite> by Anany and Maria Levitin.</footer>
+</body>
+</html>
